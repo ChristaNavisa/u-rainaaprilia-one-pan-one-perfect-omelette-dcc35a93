@@ -17,5 +17,6 @@ Variations: Prawn and chorizo — 30 g chorizo fried 2 minutes before the garlic
 Tips: (1) Prawns need only a minute — longer and they turn rubbery like the eggs. (2) Pull off the heat while the top still shines; the pan finishes it golden. (3) Garlic 30 seconds only — browned garlic turns bitter.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const OUTPUT_FILE = "entry.txt";
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), entry, "utf8");
+writeFileSync(join(outDir, OUTPUT_FILE), entry, "utf8");
